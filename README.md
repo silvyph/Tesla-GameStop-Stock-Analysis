@@ -144,4 +144,3 @@ jupyter notebook
 # Author
 
 Silvy Putri Hanafi
-Data Analysis Portfolio Project
